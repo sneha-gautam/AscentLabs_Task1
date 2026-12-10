@@ -87,7 +87,7 @@ def label(parent, text, size, color, pady=0, bold=False):
 
 
 # Heading
-label(main, "Oddly.", 76, dark, bold=True)
+label(main, "Oddly", 76, dark, bold=True)
 label(main, "Surprisingly unpredictable.", 15,
       "#75668D", (0, 15))
 
