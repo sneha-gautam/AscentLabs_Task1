@@ -1,4 +1,4 @@
-# Oddly. – Magic 8-Ball 🎱
+# Oddly – Magic 8-Ball 🎱
 
 Oddly. is a small and fun Python project that gives random answers to your questions. I made it as part of my Python Programming Internship at Ascent Labs (Task 1).
 
