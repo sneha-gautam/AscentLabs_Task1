@@ -1,4 +1,3 @@
-
 import customtkinter as ctk
 import tkinter as tk
 import random
@@ -27,12 +26,22 @@ def ask():
 
     if question.lower() == "quit":
         app.destroy()
+
     elif ask_button.cget("state") == "disabled":
         return
+
     elif not question:
         canvas.itemconfigure(answer, text="Ask something first!")
+
     else:
-        flip(random.choice(responses[mood.get()]))
+        reply = random.choice(responses[mood.get()])
+
+        print("\n--- Oddly. | Magic 8-Ball ---")
+        print("Question:", question)
+        print("Mood:", mood.get())
+        print("Answer:", reply)
+
+        flip(reply)
 
 
 def flip(reply):
@@ -70,7 +79,7 @@ def select_mood(name):
 # Main window
 ctk.set_appearance_mode("light")
 app = ctk.CTk()
-app.title("Oddly. | Magic 8-Ball")
+app.title("Oddly | Magic 8-Ball")
 app.geometry("580x730")
 app.minsize(540, 680)
 app.configure(fg_color="#F3EDE1")
@@ -87,7 +96,7 @@ def label(parent, text, size, color, pady=0, bold=False):
 
 
 # Heading
-label(main, "Oddly", 76, dark, bold=True)
+label(main, "Oddly.", 76, dark, bold=True)
 label(main, "Surprisingly unpredictable.", 15,
       "#75668D", (0, 15))
 
